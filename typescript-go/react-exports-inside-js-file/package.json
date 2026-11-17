@@ -5,7 +5,7 @@
     "type": "module",
     "devDependencies": {
         "@types/react": "^19",
-        "@typescript/native-preview": "7.0.0-dev.20260422.1",
+        "@typescript/native-preview": "latest",
         "react-redux": "^9.2.0",
         "redux": "^5.0.1",
         "typescript": "6.0.0-beta"

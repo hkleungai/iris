@@ -1,0 +1,37 @@
+/** ========> dist/main.d.ts <======== */
+import React from 'react';
+import PropTypes from 'prop-types';
+/**
+ * @param {Object} props
+ * @param {string} props.name
+ */
+declare function FunctionComponent(props: {
+    name: string;
+}): React.JSX.Element;
+export declare const FunctionComponentAlias: typeof FunctionComponent;
+export declare const ArrowComponentAlias: {
+    (props: {
+        name: string;
+    }): React.JSX.Element;
+    propTypes: {
+        name: PropTypes.Validator<string>;
+    };
+};
+export {};
+
+/** ========> dist/main2.d.ts <======== */
+import React from 'react';
+import PropTypes from 'prop-types';
+declare function FunctionComponent(props: {
+    name: string;
+}): React.JSX.Element;
+export declare const FunctionComponentAlias: typeof FunctionComponent;
+export declare const ArrowComponentAlias: {
+    (props: {
+        name: string;
+    }): React.JSX.Element;
+    propTypes: {
+        name: PropTypes.Validator<string>;
+    };
+};
+export {};

@@ -1,0 +1,27 @@
+/** ========> dist/mainJs.d.ts <======== */
+/**
+ * @param {string} arg1
+ * @param {number} arg2
+ * @param {boolean} arg3
+ */
+declare function foo(arg1: string, arg2: number, arg3: boolean): void;
+declare const funcMap: {
+    foo: typeof foo;
+    /**
+     * @param {string} arg1
+     * @param {number} arg2
+     * @param {boolean} arg3
+     */
+    bar(arg1: string, arg2: number, arg3: boolean): void;
+};
+export default funcMap;
+export declare const bar: (arg1: string, arg2: number, arg3: boolean) => void;
+
+/** ========> dist/mainTs.d.ts <======== */
+declare function foo(arg1: string, arg2: number, arg3: boolean): void;
+declare const funcMap: {
+    foo: typeof foo;
+    bar(arg1: string, arg2: number, arg3: boolean): void;
+};
+export default funcMap;
+export declare const bar: (arg1: string, arg2: number, arg3: boolean) => void;

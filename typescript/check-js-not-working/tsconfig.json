@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "rootDir": ".",
+        "outDir": "./dist",
+        "target": "esnext",
+        "types": [],
+        "sourceMap": false,
+        "strict": true,
+        "isolatedModules": true,
+        "skipLibCheck": true,
+        "allowJs": true,
+    },
+    "include": [
+        "src/*.js",
+        "src/*.d.ts",
+    ]
+}

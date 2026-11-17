@@ -1,0 +1,25 @@
+/** ========> dist/mainJs.d.ts <======== */
+import { C } from './lib.js';
+export declare class MainJs {
+    c: C;
+    constructor();
+    getFoo(): {
+        bool: boolean;
+    };
+    getBar(): {
+        bool: boolean;
+    };
+}
+
+/** ========> dist/mainTs.d.ts <======== */
+import { C } from './lib.js';
+export declare class MainTs {
+    c: C;
+    constructor(c: C);
+    getFoo(): {
+        bool: boolean;
+    };
+    getBar(): {
+        bool: boolean;
+    };
+}

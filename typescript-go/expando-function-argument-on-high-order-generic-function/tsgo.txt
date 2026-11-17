@@ -1,0 +1,39 @@
+/** ========> dist/mainJs.d.ts <======== */
+import React from 'react';
+import PropTypes from 'prop-types';
+declare function FunctionComponent(): React.JSX.Element;
+export declare const FunctionComponentWithText: typeof FunctionComponent;
+export declare const ArrowComponentWithText: {
+    (): React.JSX.Element;
+    propTypes: {
+        num: PropTypes.Requireable<number>;
+    };
+};
+export declare const FunctionComponentMemoized: React.MemoExoticComponent<typeof FunctionComponent>;
+export declare const ArrowComponentMemoized: React.MemoExoticComponent<{
+    (): React.JSX.Element;
+    propTypes: {
+        num: PropTypes.Requireable<number>;
+    };
+}>;
+export {};
+
+/** ========> dist/mainTs.d.ts <======== */
+import React from 'react';
+import PropTypes from 'prop-types';
+declare function FunctionComponent(): React.JSX.Element;
+export declare const FunctionComponentWithText: typeof FunctionComponent;
+export declare const ArrowComponentWithText: {
+    (): React.JSX.Element;
+    propTypes: {
+        num: PropTypes.Requireable<number>;
+    };
+};
+export declare const FunctionComponentMemoized: React.MemoExoticComponent<typeof FunctionComponent>;
+export declare const ArrowComponentMemoized: React.MemoExoticComponent<{
+    (): React.JSX.Element;
+    propTypes: {
+        num: PropTypes.Requireable<number>;
+    };
+}>;
+export {};

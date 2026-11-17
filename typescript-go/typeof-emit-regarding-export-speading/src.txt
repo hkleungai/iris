@@ -1,0 +1,35 @@
+/** ========> src/mainJs.js <======== */
+/**
+ * @param {string} arg1
+ * @param {number} arg2
+ * @param {boolean} arg3
+ */
+function foo(arg1, arg2, arg3) {}
+
+const funcMap = {
+    foo,
+
+    /**
+     * @param {string} arg1
+     * @param {number} arg2
+     * @param {boolean} arg3
+     */
+    bar(arg1, arg2, arg3) {},
+};
+
+export default funcMap;
+
+export const { bar } = funcMap;
+
+/** ========> src/mainTs.ts <======== */
+function foo(arg1: string, arg2: number, arg3: boolean) {}
+
+const funcMap = {
+    foo,
+
+    bar(arg1: string, arg2: number, arg3: boolean) {},
+};
+
+export default funcMap;
+
+export const { bar } = funcMap;

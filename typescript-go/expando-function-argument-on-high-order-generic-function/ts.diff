@@ -1,0 +1,57 @@
+diff --git a/tsc.txt b/tsgo.txt
+index 3e205da..e8b0015 100644
+--- a/tsc.txt
++++ b/tsgo.txt
+@@ -1,40 +1,27 @@
+ /** ========> dist/mainJs.d.ts <======== */
+-export function FunctionComponentWithText(): React.JSX.Element;
+-export namespace FunctionComponentWithText {
+-    namespace propTypes {
+-        let num: PropTypes.Requireable<number>;
+-    }
+-}
+-export function ArrowComponentWithText(): React.JSX.Element;
+-export namespace ArrowComponentWithText {
+-    export namespace propTypes_1 {
+-        let num_1: PropTypes.Requireable<number>;
+-        export { num_1 as num };
+-    }
+-    export { propTypes_1 as propTypes };
+-}
+-export const FunctionComponentMemoized: React.MemoExoticComponent<typeof FunctionComponent>;
+-export const ArrowComponentMemoized: React.MemoExoticComponent<{
++import React from 'react';
++import PropTypes from 'prop-types';
++declare function FunctionComponent(): React.JSX.Element;
++export declare const FunctionComponentWithText: typeof FunctionComponent;
++export declare const ArrowComponentWithText: {
++    (): React.JSX.Element;
++    propTypes: {
++        num: PropTypes.Requireable<number>;
++    };
++};
++export declare const FunctionComponentMemoized: React.MemoExoticComponent<typeof FunctionComponent>;
++export declare const ArrowComponentMemoized: React.MemoExoticComponent<{
+     (): React.JSX.Element;
+     propTypes: {
+         num: PropTypes.Requireable<number>;
+     };
+ }>;
+-import React from 'react';
+-import PropTypes from 'prop-types';
+-declare function FunctionComponent(): React.JSX.Element;
+-declare namespace FunctionComponent { }
+ export {};
+ 
+ /** ========> dist/mainTs.d.ts <======== */
+ import React from 'react';
+ import PropTypes from 'prop-types';
+ declare function FunctionComponent(): React.JSX.Element;
+-declare namespace FunctionComponent {
+-    var propTypes: {
+-        num: PropTypes.Requireable<number>;
+-    };
+-}
+ export declare const FunctionComponentWithText: typeof FunctionComponent;
+ export declare const ArrowComponentWithText: {
+     (): React.JSX.Element;

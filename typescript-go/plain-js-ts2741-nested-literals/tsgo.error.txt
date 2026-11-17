@@ -1,0 +1,3 @@
+src/main.js(16,1): error TS2322: Type '{ list: { x: number; y: number; }[]; }[]' is not assignable to type '{ list: { x: number; y: number; }[]; missing: null; }[]'.
+  Property 'missing' is missing in type '{ list: { x: number; y: number; }[]; }' but required in type '{ list: { x: number; y: number; }[]; missing: null; }'.
+src/main.js(18,8): error TS2741: Property 'missing' is missing in type '{ list: [{ x: number; y: number; }, { x: number; y: number; }]; }' but required in type '{ list: { x: number; y: number; }[]; missing: null; }'.

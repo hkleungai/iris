@@ -1,0 +1,1 @@
+src/main.ts(27,11): error TS2740: Type '{ m0: fake.Mock; }' is missing the following properties from type 'Buzz': m1, m2, m3, m4, and 2 more.

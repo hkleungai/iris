@@ -1,0 +1,26 @@
+diff --git a/tsc.main.d.ts b/tsgo.main.d.ts
+index 2f5acaa..545bca9 100644
+--- a/tsc.main.d.ts
++++ b/tsgo.main.d.ts
+@@ -7,16 +7,16 @@ declare let overloadInline: ((arg: string) => Promise<boolean>) | ((arg: string,
+ export declare class C {
+     classMethodInterface(...args: Parameters<typeof overloadInterface>): void;
+     classMethodInline(...args: Parameters<typeof overloadInline>): void;
+-    classFieldFunctionInterface: (...args: Parameters<typeof overloadInterface>) => void;
++    classFieldFunctionInterface: (arg: string, callback: (error: Error | null, result: boolean) => void) => void;
+     classFieldFunctionInline: (...args: Parameters<typeof overloadInline>) => void;
+-    classFieldArrowInterface: (...args: Parameters<typeof overloadInterface>) => void;
++    classFieldArrowInterface: (arg: string, callback: (error: Error | null, result: boolean) => void) => void;
+     classFieldArrowInline: (...args: Parameters<typeof overloadInline>) => void;
+ }
+ export declare function FunctionInterface(...args: Parameters<typeof overloadInterface>): void;
+ export declare function FunctionInline(...args: Parameters<typeof overloadInterface>): void;
+-export declare const FunctionAssignInterface: (...args: Parameters<typeof overloadInterface>) => void;
++export declare const FunctionAssignInterface: (arg: string, callback: (error: Error | null, result: boolean) => void) => void;
+ export declare const FunctionAssignInline: (...args: Parameters<typeof overloadInline>) => void;
+-export declare const ArrowInterface: (...args: Parameters<typeof overloadInterface>) => void;
++export declare const ArrowInterface: (arg: string, callback: (error: Error | null, result: boolean) => void) => void;
+ export declare const ArrowInline: (...args: Parameters<typeof overloadInline>) => void;
+ export {};
+ //# sourceMappingURL=main.d.ts.map
+\ No newline at end of file

@@ -1,0 +1,18 @@
+/** ========> dist/nonTopComment-js.d.ts <======== */
+export const e: 3;
+export const pi: 3;
+//# sourceMappingURL=nonTopComment-js.d.ts.map
+
+/** ========> dist/nonTopComment-ts.d.ts <======== */
+export declare const e = 3;
+export declare const pi = 3;
+//# sourceMappingURL=nonTopComment-ts.d.ts.map
+
+/** ========> dist/topComment-js.d.ts <======== */
+export const pi: 3;
+//# sourceMappingURL=topComment-js.d.ts.map
+
+/** ========> dist/topComment-ts.d.ts <======== */
+/** Comment on nothing */
+export declare const pi = 3;
+//# sourceMappingURL=topComment-ts.d.ts.map

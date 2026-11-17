@@ -1,0 +1,36 @@
+/** ========> dist/mainJs.d.ts <======== */
+export class MainJs {
+    c: C;
+    getFoo(): {
+        /**
+         * Whether `.bool` is true or not
+         */
+        bool: boolean;
+    };
+    getBar(): {
+        /**
+         * Whether `.bool` is true or not
+         */
+        bool: boolean;
+    };
+}
+import { C } from './lib.js';
+
+/** ========> dist/mainTs.d.ts <======== */
+import { C } from './lib.js';
+export declare class MainTs {
+    c: C;
+    constructor(c: C);
+    getFoo(): {
+        /**
+         * Whether `.bool` is true or not
+         */
+        bool: boolean;
+    };
+    getBar(): {
+        /**
+         * Whether `.bool` is true or not
+         */
+        bool: boolean;
+    };
+}

@@ -1,0 +1,21 @@
+{
+    // Visit https://aka.ms/tsconfig to read more about this file
+    "compilerOptions": {
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "target": "esnext",
+        "rootDir": "./src",
+        "outDir": "./dist",
+        "isolatedModules": true,
+        "allowJs": true,
+        "allowSyntheticDefaultImports": true,
+        "checkJs": false,
+        "esModuleInterop": true,
+        "experimentalDecorators": true,
+        "resolveJsonModule": true,
+        "skipLibCheck": true,
+        "strict": true,
+        "verbatimModuleSyntax": true
+    },
+    "include": ["src/**/*.js", "src/**/*.ts"]
+}

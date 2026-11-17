@@ -1,0 +1,40 @@
+/** ========> dist/mainJs.d.ts <======== */
+export class C1 extends React.Component<any, any, any> {
+    static propTypes: {
+        text: PropTypes.Validator<string>;
+    };
+    constructor(props: any);
+    constructor(props: any, context: any);
+    state: {
+        count: number;
+    };
+}
+export class C2 extends React.Component<any, any, any> {
+    static propTypes: {
+        text: PropTypes.Validator<string>;
+    };
+    constructor();
+    state: {
+        count: number;
+    };
+}
+import React from 'react';
+import PropTypes from 'prop-types';
+
+/** ========> dist/mainTs.d.ts <======== */
+import React from 'react';
+import PropTypes from 'prop-types';
+export declare class C1 extends React.Component {
+    static propTypes: {
+        text: PropTypes.Validator<string>;
+    };
+    state: {
+        count: number;
+    };
+}
+export declare class C2 extends React.Component {
+    static propTypes: {
+        text: PropTypes.Validator<string>;
+    };
+    constructor();
+}

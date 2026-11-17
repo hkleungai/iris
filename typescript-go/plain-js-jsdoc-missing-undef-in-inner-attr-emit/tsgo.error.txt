@@ -1,0 +1,3 @@
+src/main.js(18,5): error TS2345: Argument of type '{ inner: undefined; }' is not assignable to parameter of type 'Outer'.
+  Types of property 'inner' are incompatible.
+    Type 'undefined' is not assignable to type 'string'.

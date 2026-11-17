@@ -1,0 +1,7 @@
+diff --git a/tsc.txt b/tsgo.txt
+index cd7dd7d..b2bd869 100644
+--- a/tsc.txt
++++ b/tsgo.txt
+@@ -1 +1 @@
+-src/main.ts(27,11): error TS2740: Type '{ m0: Mock; }' is missing the following properties from type 'Buzz': m1, m2, m3, m4, and 2 more.
++src/main.ts(27,11): error TS2740: Type '{ m0: fake.Mock; }' is missing the following properties from type 'Buzz': m1, m2, m3, m4, and 2 more.

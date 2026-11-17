@@ -1,0 +1,14 @@
+{
+    "name": "plain-js-custom-module-side-effect-import",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.33.0",
+    "devDependencies": {
+        "@typescript/native-preview": "latest",
+        "typescript": "6.0.3"
+    }
+}
